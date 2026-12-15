@@ -1,0 +1,31 @@
+{
+  "rows": 229388,
+  "location": "s3://hh-lake/lab6/s3-20261215-a/vacancies/bronze",
+  "format": "parquet",
+  "columns": {
+    "source": "string",
+    "vacancy_id": "string",
+    "status": "string",
+    "snapshot_date": "string",
+    "published_at": "string",
+    "area": "string",
+    "employer_id": "string",
+    "employer_inn": "string",
+    "employer_ogrn": "string",
+    "employer_name": "string",
+    "name": "string",
+    "role": "string",
+    "sphere": "string",
+    "salary_from": "string",
+    "salary_to": "string",
+    "currency": "string",
+    "gross": "string",
+    "experience": "string",
+    "schedule": "string",
+    "employment": "string",
+    "key_skills": "string",
+    "description": "string",
+    "url": "string"
+  },
+  "csv_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65"
+}

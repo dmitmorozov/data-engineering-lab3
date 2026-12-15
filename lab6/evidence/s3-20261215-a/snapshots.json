@@ -1,0 +1,195 @@
+{
+  "table_location": "s3://hh-lake/lab6/s3-20261215-a/vacancies/gold",
+  "tag": "hw3",
+  "tag_snapshot_id": 3576262829455870267,
+  "current_snapshot_id": 7759465964038558810,
+  "history": [
+    {
+      "made_current_at": "2026-12-15T14:34:41.954000",
+      "snapshot_id": 3576262829455870267,
+      "parent_id": null,
+      "is_current_ancestor": true
+    },
+    {
+      "made_current_at": "2026-12-15T14:34:47.045000",
+      "snapshot_id": 8060530457624594433,
+      "parent_id": 3576262829455870267,
+      "is_current_ancestor": true
+    },
+    {
+      "made_current_at": "2026-12-15T14:34:47.464000",
+      "snapshot_id": 7759465964038558810,
+      "parent_id": 8060530457624594433,
+      "is_current_ancestor": true
+    }
+  ],
+  "snapshots": [
+    {
+      "committed_at": "2026-12-15T14:34:41.954000",
+      "snapshot_id": 3576262829455870267,
+      "parent_id": null,
+      "operation": "append",
+      "manifest_list": "s3://hh-lake/lab6/s3-20261215-a/vacancies/gold/metadata/snap-3576262829455870267-0-b6e283b5-9b3d-4811-8acf-e77d4df7534f.avro",
+      "summary": [
+        [
+          "added-files-size",
+          "484938"
+        ],
+        [
+          "added-data-files",
+          "1"
+        ],
+        [
+          "added-records",
+          "101718"
+        ],
+        [
+          "min-salary-n",
+          "30"
+        ],
+        [
+          "total-data-files",
+          "1"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-records",
+          "101718"
+        ],
+        [
+          "total-files-size",
+          "484938"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ]
+      ]
+    },
+    {
+      "committed_at": "2026-12-15T14:34:47.045000",
+      "snapshot_id": 8060530457624594433,
+      "parent_id": 3576262829455870267,
+      "operation": "delete",
+      "manifest_list": "s3://hh-lake/lab6/s3-20261215-a/vacancies/gold/metadata/snap-8060530457624594433-0-3b822ce0-30ad-42bd-bc49-486b70130da6.avro",
+      "summary": [
+        [
+          "removed-files-size",
+          "484938"
+        ],
+        [
+          "deleted-data-files",
+          "1"
+        ],
+        [
+          "deleted-records",
+          "101718"
+        ],
+        [
+          "min-salary-n",
+          "10"
+        ],
+        [
+          "total-data-files",
+          "0"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-records",
+          "0"
+        ],
+        [
+          "total-files-size",
+          "0"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ]
+      ]
+    },
+    {
+      "committed_at": "2026-12-15T14:34:47.464000",
+      "snapshot_id": 7759465964038558810,
+      "parent_id": 8060530457624594433,
+      "operation": "append",
+      "manifest_list": "s3://hh-lake/lab6/s3-20261215-a/vacancies/gold/metadata/snap-7759465964038558810-0-43b8fdbe-5ea9-4533-9426-32c09dbb591c.avro",
+      "summary": [
+        [
+          "added-files-size",
+          "487767"
+        ],
+        [
+          "added-data-files",
+          "1"
+        ],
+        [
+          "added-records",
+          "101718"
+        ],
+        [
+          "min-salary-n",
+          "10"
+        ],
+        [
+          "total-data-files",
+          "1"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-records",
+          "101718"
+        ],
+        [
+          "total-files-size",
+          "487767"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "version_comparison": [
+    {
+      "kind": 1,
+      "below_10": 1176,
+      "new_at_10": 58,
+      "already_at_30": 22
+    },
+    {
+      "kind": 2,
+      "below_10": 15103,
+      "new_at_10": 529,
+      "already_at_30": 15
+    },
+    {
+      "kind": 3,
+      "below_10": 80717,
+      "new_at_10": 4098,
+      "already_at_30": 0
+    }
+  ]
+}

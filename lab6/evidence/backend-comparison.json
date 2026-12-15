@@ -1,0 +1,33 @@
+{
+  "run_ids": {
+    "local": "local-20261215-c",
+    "s3": "s3-20261215-a"
+  },
+  "backends_equal": true,
+  "gold_and_rankings": {
+    "local": {
+      "hw3": {
+        "rows": 101718,
+        "sha256": "f7ef0fedbad68053fc5e8522824392737a1aa84e1cfd6900b4676fcae7c8cabd"
+      },
+      "threshold10": {
+        "rows": 101718,
+        "sha256": "3288d0ba32a278b56a1ec0f03361c3156499c95ea508a3e6af5e8229622dedbb"
+      },
+      "rankings_sha256": "3945e782d838ff572eafddc10094a2025cca572585d6fb8e1b8009c9e28ea673"
+    },
+    "s3": {
+      "hw3": {
+        "rows": 101718,
+        "sha256": "f7ef0fedbad68053fc5e8522824392737a1aa84e1cfd6900b4676fcae7c8cabd"
+      },
+      "threshold10": {
+        "rows": 101718,
+        "sha256": "3288d0ba32a278b56a1ec0f03361c3156499c95ea508a3e6af5e8229622dedbb"
+      },
+      "rankings_sha256": "3945e782d838ff572eafddc10094a2025cca572585d6fb8e1b8009c9e28ea673"
+    }
+  },
+  "s3_objects": 181,
+  "s3_bytes": 202646877
+}

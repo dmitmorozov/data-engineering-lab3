@@ -1,0 +1,57 @@
+{
+  "rows": 2057,
+  "location": "s3://hh-lake/lab6/s3-20261215-a/vacancies/silver",
+  "partition_spec": "[\n  1000: published_month: month(4)\n]",
+  "partitions": [
+    {
+      "month": "2024-07",
+      "rows": 43,
+      "files": 1
+    },
+    {
+      "month": "2024-08",
+      "rows": 650,
+      "files": 1
+    },
+    {
+      "month": "2024-09",
+      "rows": 334,
+      "files": 1
+    },
+    {
+      "month": "2024-03",
+      "rows": 251,
+      "files": 1
+    },
+    {
+      "month": "2023-12",
+      "rows": 204,
+      "files": 1
+    },
+    {
+      "month": "2024-01",
+      "rows": 217,
+      "files": 1
+    },
+    {
+      "month": "2024-02",
+      "rows": 329,
+      "files": 1
+    },
+    {
+      "month": "2024-05",
+      "rows": 17,
+      "files": 1
+    },
+    {
+      "month": "2024-04",
+      "rows": 8,
+      "files": 1
+    },
+    {
+      "month": "2024-06",
+      "rows": 4,
+      "files": 1
+    }
+  ]
+}

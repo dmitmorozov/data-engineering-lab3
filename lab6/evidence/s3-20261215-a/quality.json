@@ -1,0 +1,15 @@
+{
+  "vacancies": 2057,
+  "salary_net_valid": 579,
+  "vacancies_without_skills": 787,
+  "required_fields": 0,
+  "duplicate_identity": 0,
+  "publication_date": 0,
+  "skill_tokens": 0,
+  "skill_duplicates_normalized": 0,
+  "salary_bounds": 0,
+  "salary_currency_or_gross": 0,
+  "salary_net_range": 0,
+  "examples": [],
+  "as_of": "2026-12-15"
+}
