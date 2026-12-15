@@ -1,0 +1,473 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "prompt": "evidence_candidates",
+  "cases": 20,
+  "chunk_chars": 1200,
+  "overlap_chars": 200,
+  "changed": 0,
+  "correct": {
+    "whole": 20,
+    "chunks": 20
+  },
+  "total_seconds": {
+    "whole": 113.60999999999999,
+    "chunks": 163.827
+  },
+  "median_seconds": {
+    "whole": 5.781,
+    "chunks": 7.7575
+  },
+  "chunk_to_whole_time_ratio": 1.442012146818062,
+  "chosen_strategy": "whole",
+  "results": [
+    {
+      "vacancy_id": 106801938,
+      "chars": 5191,
+      "parts": 6,
+      "reference": "офис",
+      "whole": {
+        "label": "офис",
+        "seconds": 7.094,
+        "prompt_tokens": [
+          1682
+        ]
+      },
+      "chunks": {
+        "label": "офис",
+        "seconds": 12.484,
+        "prompt_tokens": [
+          480,
+          486,
+          498,
+          483,
+          504,
+          194
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106962905,
+      "chars": 4122,
+      "parts": 4,
+      "reference": "гибрид",
+      "chunks": {
+        "label": "гибрид",
+        "seconds": 9.516,
+        "prompt_tokens": [
+          487,
+          478,
+          491,
+          509
+        ]
+      },
+      "whole": {
+        "label": "гибрид",
+        "seconds": 6.828,
+        "prompt_tokens": [
+          1394
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107015941,
+      "chars": 3432,
+      "parts": 4,
+      "reference": "гибрид",
+      "whole": {
+        "label": "гибрид",
+        "seconds": 6.39,
+        "prompt_tokens": [
+          1192
+        ]
+      },
+      "chunks": {
+        "label": "гибрид",
+        "seconds": 8.969,
+        "prompt_tokens": [
+          491,
+          480,
+          488,
+          277
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106833255,
+      "chars": 3426,
+      "parts": 4,
+      "reference": "удалённо",
+      "chunks": {
+        "label": "удалённо",
+        "seconds": 9.328,
+        "prompt_tokens": [
+          509,
+          522,
+          517,
+          264
+        ]
+      },
+      "whole": {
+        "label": "удалённо",
+        "seconds": 5.969,
+        "prompt_tokens": [
+          1220
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106892548,
+      "chars": 3304,
+      "parts": 4,
+      "reference": "гибрид",
+      "whole": {
+        "label": "гибрид",
+        "seconds": 6.078,
+        "prompt_tokens": [
+          1164
+        ]
+      },
+      "chunks": {
+        "label": "гибрид",
+        "seconds": 8.938,
+        "prompt_tokens": [
+          478,
+          528,
+          511,
+          226
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107149108,
+      "chars": 3291,
+      "parts": 4,
+      "reference": "гибрид",
+      "chunks": {
+        "label": "гибрид",
+        "seconds": 9.296,
+        "prompt_tokens": [
+          477,
+          521,
+          548,
+          244
+        ]
+      },
+      "whole": {
+        "label": "гибрид",
+        "seconds": 5.86,
+        "prompt_tokens": [
+          1182
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106835761,
+      "chars": 3212,
+      "parts": 4,
+      "reference": "гибрид",
+      "whole": {
+        "label": "гибрид",
+        "seconds": 5.812,
+        "prompt_tokens": [
+          1112
+        ]
+      },
+      "chunks": {
+        "label": "гибрид",
+        "seconds": 8.891,
+        "prompt_tokens": [
+          494,
+          493,
+          513,
+          207
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107146296,
+      "chars": 3140,
+      "parts": 3,
+      "reference": "удалённо",
+      "chunks": {
+        "label": "удалённо",
+        "seconds": 7.875,
+        "prompt_tokens": [
+          507,
+          527,
+          518
+        ]
+      },
+      "whole": {
+        "label": "удалённо",
+        "seconds": 5.969,
+        "prompt_tokens": [
+          1166
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106926447,
+      "chars": 3079,
+      "parts": 3,
+      "reference": "не указано",
+      "whole": {
+        "label": "не указано",
+        "seconds": 5.547,
+        "prompt_tokens": [
+          1043
+        ]
+      },
+      "chunks": {
+        "label": "не указано",
+        "seconds": 7.14,
+        "prompt_tokens": [
+          459,
+          490,
+          464
+        ]
+      }
+    },
+    {
+      "vacancy_id": 97640168,
+      "chars": 3019,
+      "parts": 3,
+      "reference": "гибрид",
+      "chunks": {
+        "label": "гибрид",
+        "seconds": 7.953,
+        "prompt_tokens": [
+          526,
+          520,
+          507
+        ]
+      },
+      "whole": {
+        "label": "гибрид",
+        "seconds": 5.953,
+        "prompt_tokens": [
+          1143
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107156377,
+      "chars": 2949,
+      "parts": 3,
+      "reference": "гибрид",
+      "whole": {
+        "label": "гибрид",
+        "seconds": 5.329,
+        "prompt_tokens": [
+          1090
+        ]
+      },
+      "chunks": {
+        "label": "гибрид",
+        "seconds": 7.64,
+        "prompt_tokens": [
+          516,
+          533,
+          453
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106898459,
+      "chars": 2893,
+      "parts": 3,
+      "reference": "удалённо",
+      "chunks": {
+        "label": "удалённо",
+        "seconds": 7.531,
+        "prompt_tokens": [
+          529,
+          505,
+          409
+        ]
+      },
+      "whole": {
+        "label": "удалённо",
+        "seconds": 5.094,
+        "prompt_tokens": [
+          1052
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106842499,
+      "chars": 2880,
+      "parts": 3,
+      "reference": "не указано",
+      "whole": {
+        "label": "не указано",
+        "seconds": 5.781,
+        "prompt_tokens": [
+          1120
+        ]
+      },
+      "chunks": {
+        "label": "не указано",
+        "seconds": 8.016,
+        "prompt_tokens": [
+          546,
+          540,
+          423
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106078029,
+      "chars": 2845,
+      "parts": 3,
+      "reference": "не указано",
+      "chunks": {
+        "label": "не указано",
+        "seconds": 7.078,
+        "prompt_tokens": [
+          483,
+          491,
+          407
+        ]
+      },
+      "whole": {
+        "label": "не указано",
+        "seconds": 5.078,
+        "prompt_tokens": [
+          998
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106487594,
+      "chars": 2792,
+      "parts": 3,
+      "reference": "не указано",
+      "whole": {
+        "label": "не указано",
+        "seconds": 5.781,
+        "prompt_tokens": [
+          1054
+        ]
+      },
+      "chunks": {
+        "label": "не указано",
+        "seconds": 7.406,
+        "prompt_tokens": [
+          509,
+          520,
+          426
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107107879,
+      "chars": 2726,
+      "parts": 3,
+      "reference": "не указано",
+      "chunks": {
+        "label": "не указано",
+        "seconds": 7.016,
+        "prompt_tokens": [
+          499,
+          504,
+          366
+        ]
+      },
+      "whole": {
+        "label": "не указано",
+        "seconds": 5.047,
+        "prompt_tokens": [
+          980
+        ]
+      }
+    },
+    {
+      "vacancy_id": 103910165,
+      "chars": 2719,
+      "parts": 3,
+      "reference": "гибрид",
+      "whole": {
+        "label": "гибрид",
+        "seconds": 5.484,
+        "prompt_tokens": [
+          1013
+        ]
+      },
+      "chunks": {
+        "label": "гибрид",
+        "seconds": 7.188,
+        "prompt_tokens": [
+          522,
+          496,
+          370
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106727326,
+      "chars": 2703,
+      "parts": 3,
+      "reference": "удалённо",
+      "chunks": {
+        "label": "удалённо",
+        "seconds": 6.937,
+        "prompt_tokens": [
+          490,
+          539,
+          365
+        ]
+      },
+      "whole": {
+        "label": "удалённо",
+        "seconds": 5.047,
+        "prompt_tokens": [
+          988
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106802103,
+      "chars": 2698,
+      "parts": 3,
+      "reference": "не указано",
+      "whole": {
+        "label": "не указано",
+        "seconds": 4.672,
+        "prompt_tokens": [
+          959
+        ]
+      },
+      "chunks": {
+        "label": "не указано",
+        "seconds": 7.266,
+        "prompt_tokens": [
+          500,
+          496,
+          339
+        ]
+      }
+    },
+    {
+      "vacancy_id": 102129529,
+      "chars": 2652,
+      "parts": 3,
+      "reference": "не указано",
+      "chunks": {
+        "label": "не указано",
+        "seconds": 7.359,
+        "prompt_tokens": [
+          550,
+          481,
+          332
+        ]
+      },
+      "whole": {
+        "label": "не указано",
+        "seconds": 4.797,
+        "prompt_tokens": [
+          986
+        ]
+      }
+    }
+  ]
+}

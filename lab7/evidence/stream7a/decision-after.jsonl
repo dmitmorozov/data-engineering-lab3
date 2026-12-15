@@ -1,0 +1,150 @@
+{"event": "vacancy_received", "at": "2026-12-15T18:32:48.332Z", "vacancy_id": 106949498, "offset": 75}
+{"event": "decision_committed", "at": "2026-12-15T18:32:49.008Z", "vacancy_id": 106949498, "offset": 75, "next_offset": 76, "answer_offset": 75, "elapsed_s": 0.672}
+{"event": "vacancy_received", "at": "2026-12-15T18:32:49.008Z", "vacancy_id": 106947742, "offset": 76}
+{"event": "decision_committed", "at": "2026-12-15T18:32:51.877Z", "vacancy_id": 106947742, "offset": 76, "next_offset": 77, "answer_offset": 76, "elapsed_s": 2.875}
+{"event": "vacancy_received", "at": "2026-12-15T18:32:51.877Z", "vacancy_id": 106946974, "offset": 77}
+{"event": "decision_committed", "at": "2026-12-15T18:32:55.627Z", "vacancy_id": 106946974, "offset": 77, "next_offset": 78, "answer_offset": 77, "elapsed_s": 3.75}
+{"event": "vacancy_received", "at": "2026-12-15T18:32:55.628Z", "vacancy_id": 106737521, "offset": 78}
+{"event": "decision_committed", "at": "2026-12-15T18:32:58.983Z", "vacancy_id": 106737521, "offset": 78, "next_offset": 79, "answer_offset": 78, "elapsed_s": 3.359}
+{"event": "vacancy_received", "at": "2026-12-15T18:32:58.983Z", "vacancy_id": 106727326, "offset": 79}
+{"event": "decision_committed", "at": "2026-12-15T18:32:59.999Z", "vacancy_id": 106727326, "offset": 79, "next_offset": 80, "answer_offset": 79, "elapsed_s": 1.016}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:00.000Z", "vacancy_id": 103910165, "offset": 80}
+{"event": "decision_committed", "at": "2026-12-15T18:33:00.984Z", "vacancy_id": 103910165, "offset": 80, "next_offset": 81, "answer_offset": 80, "elapsed_s": 0.984}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:00.985Z", "vacancy_id": 106932207, "offset": 81}
+{"event": "decision_committed", "at": "2026-12-15T18:33:05.053Z", "vacancy_id": 106932207, "offset": 81, "next_offset": 82, "answer_offset": 81, "elapsed_s": 4.063}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:05.053Z", "vacancy_id": 106926447, "offset": 82}
+{"event": "decision_committed", "at": "2026-12-15T18:33:06.075Z", "vacancy_id": 106926447, "offset": 82, "next_offset": 83, "answer_offset": 82, "elapsed_s": 1.031}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:06.075Z", "vacancy_id": 106487594, "offset": 83}
+{"event": "decision_committed", "at": "2026-12-15T18:33:07.163Z", "vacancy_id": 106487594, "offset": 83, "next_offset": 84, "answer_offset": 83, "elapsed_s": 1.078}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:07.163Z", "vacancy_id": 106263858, "offset": 84}
+{"event": "decision_committed", "at": "2026-12-15T18:33:11.742Z", "vacancy_id": 106263858, "offset": 84, "next_offset": 85, "answer_offset": 84, "elapsed_s": 4.578}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:11.743Z", "vacancy_id": 106078029, "offset": 85}
+{"event": "decision_committed", "at": "2026-12-15T18:33:12.937Z", "vacancy_id": 106078029, "offset": 85, "next_offset": 86, "answer_offset": 85, "elapsed_s": 1.187}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:12.938Z", "vacancy_id": 106920375, "offset": 86}
+{"event": "decision_committed", "at": "2026-12-15T18:33:17.331Z", "vacancy_id": 106920375, "offset": 86, "next_offset": 87, "answer_offset": 86, "elapsed_s": 4.391}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:17.331Z", "vacancy_id": 106920305, "offset": 87}
+{"event": "decision_committed", "at": "2026-12-15T18:33:21.721Z", "vacancy_id": 106920305, "offset": 87, "next_offset": 88, "answer_offset": 87, "elapsed_s": 4.39}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:21.721Z", "vacancy_id": 106918667, "offset": 88}
+{"event": "decision_committed", "at": "2026-12-15T18:33:24.139Z", "vacancy_id": 106918667, "offset": 88, "next_offset": 89, "answer_offset": 88, "elapsed_s": 2.422}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:24.140Z", "vacancy_id": 106918384, "offset": 89}
+{"event": "decision_committed", "at": "2026-12-15T18:33:27.849Z", "vacancy_id": 106918384, "offset": 89, "next_offset": 90, "answer_offset": 89, "elapsed_s": 3.703}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:27.849Z", "vacancy_id": 106914589, "offset": 90}
+{"event": "decision_committed", "at": "2026-12-15T18:33:32.877Z", "vacancy_id": 106914589, "offset": 90, "next_offset": 91, "answer_offset": 90, "elapsed_s": 5.032}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:32.878Z", "vacancy_id": 106914497, "offset": 91}
+{"event": "decision_committed", "at": "2026-12-15T18:33:38.044Z", "vacancy_id": 106914497, "offset": 91, "next_offset": 92, "answer_offset": 91, "elapsed_s": 5.172}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:38.044Z", "vacancy_id": 106913167, "offset": 92}
+{"event": "decision_committed", "at": "2026-12-15T18:33:41.325Z", "vacancy_id": 106913167, "offset": 92, "next_offset": 93, "answer_offset": 92, "elapsed_s": 3.281}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:41.325Z", "vacancy_id": 106911643, "offset": 93}
+{"event": "decision_committed", "at": "2026-12-15T18:33:46.349Z", "vacancy_id": 106911643, "offset": 93, "next_offset": 94, "answer_offset": 93, "elapsed_s": 5.031}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:46.349Z", "vacancy_id": 106911025, "offset": 94}
+{"event": "decision_committed", "at": "2026-12-15T18:33:49.560Z", "vacancy_id": 106911025, "offset": 94, "next_offset": 95, "answer_offset": 94, "elapsed_s": 3.203}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:49.560Z", "vacancy_id": 106909491, "offset": 95}
+{"event": "decision_committed", "at": "2026-12-15T18:33:53.245Z", "vacancy_id": 106909491, "offset": 95, "next_offset": 96, "answer_offset": 95, "elapsed_s": 3.688}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:53.246Z", "vacancy_id": 106909372, "offset": 96}
+{"event": "decision_committed", "at": "2026-12-15T18:33:56.516Z", "vacancy_id": 106909372, "offset": 96, "next_offset": 97, "answer_offset": 96, "elapsed_s": 3.265}
+{"event": "vacancy_received", "at": "2026-12-15T18:33:56.517Z", "vacancy_id": 106907696, "offset": 97}
+{"event": "decision_committed", "at": "2026-12-15T18:34:01.602Z", "vacancy_id": 106907696, "offset": 97, "next_offset": 98, "answer_offset": 97, "elapsed_s": 5.094}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:01.603Z", "vacancy_id": 106907442, "offset": 98}
+{"event": "decision_committed", "at": "2026-12-15T18:34:05.485Z", "vacancy_id": 106907442, "offset": 98, "next_offset": 99, "answer_offset": 98, "elapsed_s": 3.875}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:05.485Z", "vacancy_id": 106906920, "offset": 99}
+{"event": "decision_committed", "at": "2026-12-15T18:34:09.699Z", "vacancy_id": 106906920, "offset": 99, "next_offset": 100, "answer_offset": 99, "elapsed_s": 4.219}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:09.699Z", "vacancy_id": 106906398, "offset": 100}
+{"event": "decision_committed", "at": "2026-12-15T18:34:14.731Z", "vacancy_id": 106906398, "offset": 100, "next_offset": 101, "answer_offset": 100, "elapsed_s": 5.031}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:14.731Z", "vacancy_id": 106906013, "offset": 101}
+{"event": "decision_committed", "at": "2026-12-15T18:34:17.851Z", "vacancy_id": 106906013, "offset": 101, "next_offset": 102, "answer_offset": 101, "elapsed_s": 3.125}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:17.851Z", "vacancy_id": 106904824, "offset": 102}
+{"event": "decision_committed", "at": "2026-12-15T18:34:20.955Z", "vacancy_id": 106904824, "offset": 102, "next_offset": 103, "answer_offset": 102, "elapsed_s": 3.109}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:20.956Z", "vacancy_id": 106901311, "offset": 103}
+{"event": "decision_committed", "at": "2026-12-15T18:34:25.868Z", "vacancy_id": 106901311, "offset": 103, "next_offset": 104, "answer_offset": 103, "elapsed_s": 4.907}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:25.868Z", "vacancy_id": 106899196, "offset": 104}
+{"event": "decision_committed", "at": "2026-12-15T18:34:28.566Z", "vacancy_id": 106899196, "offset": 104, "next_offset": 105, "answer_offset": 104, "elapsed_s": 2.703}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:28.567Z", "vacancy_id": 106898459, "offset": 105}
+{"event": "decision_committed", "at": "2026-12-15T18:34:29.818Z", "vacancy_id": 106898459, "offset": 105, "next_offset": 106, "answer_offset": 105, "elapsed_s": 1.25}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:29.818Z", "vacancy_id": 106897605, "offset": 106}
+{"event": "decision_committed", "at": "2026-12-15T18:34:32.672Z", "vacancy_id": 106897605, "offset": 106, "next_offset": 107, "answer_offset": 106, "elapsed_s": 2.859}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:32.673Z", "vacancy_id": 106894247, "offset": 107}
+{"event": "decision_committed", "at": "2026-12-15T18:34:36.863Z", "vacancy_id": 106894247, "offset": 107, "next_offset": 108, "answer_offset": 107, "elapsed_s": 4.188}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:36.863Z", "vacancy_id": 106892548, "offset": 108}
+{"event": "decision_committed", "at": "2026-12-15T18:34:38.001Z", "vacancy_id": 106892548, "offset": 108, "next_offset": 109, "answer_offset": 108, "elapsed_s": 1.14}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:38.001Z", "vacancy_id": 106892524, "offset": 109}
+{"event": "decision_committed", "at": "2026-12-15T18:34:41.327Z", "vacancy_id": 106892524, "offset": 109, "next_offset": 110, "answer_offset": 109, "elapsed_s": 3.328}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:41.327Z", "vacancy_id": 106892042, "offset": 110}
+{"event": "decision_committed", "at": "2026-12-15T18:34:45.604Z", "vacancy_id": 106892042, "offset": 110, "next_offset": 111, "answer_offset": 110, "elapsed_s": 4.266}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:45.604Z", "vacancy_id": 106891849, "offset": 111}
+{"event": "decision_committed", "at": "2026-12-15T18:34:48.861Z", "vacancy_id": 106891849, "offset": 111, "next_offset": 112, "answer_offset": 111, "elapsed_s": 3.266}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:48.862Z", "vacancy_id": 106891537, "offset": 112}
+{"event": "decision_committed", "at": "2026-12-15T18:34:52.623Z", "vacancy_id": 106891537, "offset": 112, "next_offset": 113, "answer_offset": 112, "elapsed_s": 3.765}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:52.623Z", "vacancy_id": 106890638, "offset": 113}
+{"event": "decision_committed", "at": "2026-12-15T18:34:56.970Z", "vacancy_id": 106890638, "offset": 113, "next_offset": 114, "answer_offset": 113, "elapsed_s": 4.344}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:56.970Z", "vacancy_id": 106890383, "offset": 114}
+{"event": "decision_committed", "at": "2026-12-15T18:34:59.131Z", "vacancy_id": 106890383, "offset": 114, "next_offset": 115, "answer_offset": 114, "elapsed_s": 2.156}
+{"event": "vacancy_received", "at": "2026-12-15T18:34:59.131Z", "vacancy_id": 106890372, "offset": 115}
+{"event": "decision_committed", "at": "2026-12-15T18:35:02.932Z", "vacancy_id": 106890372, "offset": 115, "next_offset": 116, "answer_offset": 115, "elapsed_s": 3.797}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:02.932Z", "vacancy_id": 106890342, "offset": 116}
+{"event": "decision_committed", "at": "2026-12-15T18:35:06.696Z", "vacancy_id": 106890342, "offset": 116, "next_offset": 117, "answer_offset": 116, "elapsed_s": 3.766}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:06.696Z", "vacancy_id": 106886979, "offset": 117}
+{"event": "decision_committed", "at": "2026-12-15T18:35:10.107Z", "vacancy_id": 106886979, "offset": 117, "next_offset": 118, "answer_offset": 117, "elapsed_s": 3.422}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:10.108Z", "vacancy_id": 106886971, "offset": 118}
+{"event": "decision_committed", "at": "2026-12-15T18:35:16.152Z", "vacancy_id": 106886971, "offset": 118, "next_offset": 119, "answer_offset": 118, "elapsed_s": 6.047}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:16.152Z", "vacancy_id": 106885076, "offset": 119}
+{"event": "decision_committed", "at": "2026-12-15T18:35:21.214Z", "vacancy_id": 106885076, "offset": 119, "next_offset": 120, "answer_offset": 119, "elapsed_s": 5.062}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:21.214Z", "vacancy_id": 106883806, "offset": 120}
+{"event": "decision_committed", "at": "2026-12-15T18:35:24.960Z", "vacancy_id": 106883806, "offset": 120, "next_offset": 121, "answer_offset": 120, "elapsed_s": 3.734}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:24.960Z", "vacancy_id": 106692739, "offset": 121}
+{"event": "decision_committed", "at": "2026-12-15T18:35:29.724Z", "vacancy_id": 106692739, "offset": 121, "next_offset": 122, "answer_offset": 121, "elapsed_s": 4.766}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:29.725Z", "vacancy_id": 106401132, "offset": 122}
+{"event": "decision_committed", "at": "2026-12-15T18:35:33.381Z", "vacancy_id": 106401132, "offset": 122, "next_offset": 123, "answer_offset": 122, "elapsed_s": 3.656}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:33.381Z", "vacancy_id": 106374162, "offset": 123}
+{"event": "decision_committed", "at": "2026-12-15T18:35:36.459Z", "vacancy_id": 106374162, "offset": 123, "next_offset": 124, "answer_offset": 123, "elapsed_s": 3.078}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:36.459Z", "vacancy_id": 106340787, "offset": 124}
+{"event": "decision_committed", "at": "2026-12-15T18:35:39.709Z", "vacancy_id": 106340787, "offset": 124, "next_offset": 125, "answer_offset": 124, "elapsed_s": 3.25}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:39.709Z", "vacancy_id": 106268019, "offset": 125}
+{"event": "decision_committed", "at": "2026-12-15T18:35:45.339Z", "vacancy_id": 106268019, "offset": 125, "next_offset": 126, "answer_offset": 125, "elapsed_s": 5.641}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:45.339Z", "vacancy_id": 105777396, "offset": 126}
+{"event": "decision_committed", "at": "2026-12-15T18:35:48.340Z", "vacancy_id": 105777396, "offset": 126, "next_offset": 127, "answer_offset": 126, "elapsed_s": 3.0}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:48.340Z", "vacancy_id": 105689512, "offset": 127}
+{"event": "decision_committed", "at": "2026-12-15T18:35:51.784Z", "vacancy_id": 105689512, "offset": 127, "next_offset": 128, "answer_offset": 127, "elapsed_s": 3.438}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:51.784Z", "vacancy_id": 105466212, "offset": 128}
+{"event": "decision_committed", "at": "2026-12-15T18:35:55.924Z", "vacancy_id": 105466212, "offset": 128, "next_offset": 129, "answer_offset": 128, "elapsed_s": 4.14}
+{"event": "vacancy_received", "at": "2026-12-15T18:35:55.925Z", "vacancy_id": 104959745, "offset": 129}
+{"event": "decision_committed", "at": "2026-12-15T18:36:00.622Z", "vacancy_id": 104959745, "offset": 129, "next_offset": 130, "answer_offset": 129, "elapsed_s": 4.703}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:00.622Z", "vacancy_id": 106842499, "offset": 130}
+{"event": "decision_committed", "at": "2026-12-15T18:36:01.882Z", "vacancy_id": 106842499, "offset": 130, "next_offset": 131, "answer_offset": 130, "elapsed_s": 1.266}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:01.882Z", "vacancy_id": 106838802, "offset": 131}
+{"event": "decision_committed", "at": "2026-12-15T18:36:07.243Z", "vacancy_id": 106838802, "offset": 131, "next_offset": 132, "answer_offset": 131, "elapsed_s": 5.359}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:07.244Z", "vacancy_id": 106836381, "offset": 132}
+{"event": "decision_committed", "at": "2026-12-15T18:36:09.673Z", "vacancy_id": 106836381, "offset": 132, "next_offset": 133, "answer_offset": 132, "elapsed_s": 2.422}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:09.673Z", "vacancy_id": 106835761, "offset": 133}
+{"event": "decision_committed", "at": "2026-12-15T18:36:11.060Z", "vacancy_id": 106835761, "offset": 133, "next_offset": 134, "answer_offset": 133, "elapsed_s": 1.391}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:11.060Z", "vacancy_id": 106833255, "offset": 134}
+{"event": "decision_committed", "at": "2026-12-15T18:36:12.625Z", "vacancy_id": 106833255, "offset": 134, "next_offset": 135, "answer_offset": 134, "elapsed_s": 1.562}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:12.625Z", "vacancy_id": 106829481, "offset": 135}
+{"event": "decision_committed", "at": "2026-12-15T18:36:18.905Z", "vacancy_id": 106829481, "offset": 135, "next_offset": 136, "answer_offset": 135, "elapsed_s": 6.282}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:18.905Z", "vacancy_id": 106827424, "offset": 136}
+{"event": "decision_committed", "at": "2026-12-15T18:36:22.810Z", "vacancy_id": 106827424, "offset": 136, "next_offset": 137, "answer_offset": 136, "elapsed_s": 3.906}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:22.810Z", "vacancy_id": 106821887, "offset": 137}
+{"event": "decision_committed", "at": "2026-12-15T18:36:27.773Z", "vacancy_id": 106821887, "offset": 137, "next_offset": 138, "answer_offset": 137, "elapsed_s": 4.969}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:27.774Z", "vacancy_id": 106821583, "offset": 138}
+{"event": "decision_committed", "at": "2026-12-15T18:36:31.655Z", "vacancy_id": 106821583, "offset": 138, "next_offset": 139, "answer_offset": 138, "elapsed_s": 3.875}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:31.656Z", "vacancy_id": 106814814, "offset": 139}
+{"event": "decision_committed", "at": "2026-12-15T18:36:35.504Z", "vacancy_id": 106814814, "offset": 139, "next_offset": 140, "answer_offset": 139, "elapsed_s": 3.859}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:35.505Z", "vacancy_id": 106811007, "offset": 140}
+{"event": "decision_committed", "at": "2026-12-15T18:36:40.200Z", "vacancy_id": 106811007, "offset": 140, "next_offset": 141, "answer_offset": 140, "elapsed_s": 4.687}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:40.200Z", "vacancy_id": 106810773, "offset": 141}
+{"event": "decision_committed", "at": "2026-12-15T18:36:45.305Z", "vacancy_id": 106810773, "offset": 141, "next_offset": 142, "answer_offset": 141, "elapsed_s": 5.11}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:45.305Z", "vacancy_id": 106804999, "offset": 142}
+{"event": "decision_committed", "at": "2026-12-15T18:36:47.083Z", "vacancy_id": 106804999, "offset": 142, "next_offset": 143, "answer_offset": 142, "elapsed_s": 1.781}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:47.083Z", "vacancy_id": 106730386, "offset": 143}
+{"event": "decision_committed", "at": "2026-12-15T18:36:49.600Z", "vacancy_id": 106730386, "offset": 143, "next_offset": 144, "answer_offset": 143, "elapsed_s": 2.516}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:49.601Z", "vacancy_id": 106802359, "offset": 144}
+{"event": "decision_committed", "at": "2026-12-15T18:36:52.641Z", "vacancy_id": 106802359, "offset": 144, "next_offset": 145, "answer_offset": 144, "elapsed_s": 3.047}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:52.641Z", "vacancy_id": 106802103, "offset": 145}
+{"event": "decision_committed", "at": "2026-12-15T18:36:53.826Z", "vacancy_id": 106802103, "offset": 145, "next_offset": 146, "answer_offset": 145, "elapsed_s": 1.171}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:53.826Z", "vacancy_id": 106801938, "offset": 146}
+{"event": "decision_committed", "at": "2026-12-15T18:36:55.874Z", "vacancy_id": 106801938, "offset": 146, "next_offset": 147, "answer_offset": 146, "elapsed_s": 2.063}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:55.874Z", "vacancy_id": 106798925, "offset": 147}
+{"event": "decision_committed", "at": "2026-12-15T18:36:59.626Z", "vacancy_id": 106798925, "offset": 147, "next_offset": 148, "answer_offset": 147, "elapsed_s": 3.75}
+{"event": "vacancy_received", "at": "2026-12-15T18:36:59.626Z", "vacancy_id": 106798330, "offset": 148}
+{"event": "decision_committed", "at": "2026-12-15T18:37:02.216Z", "vacancy_id": 106798330, "offset": 148, "next_offset": 149, "answer_offset": 148, "elapsed_s": 2.578}
+{"event": "vacancy_received", "at": "2026-12-15T18:37:02.217Z", "vacancy_id": 106796799, "offset": 149}
+{"event": "decision_committed", "at": "2026-12-15T18:37:07.701Z", "vacancy_id": 106796799, "offset": 149, "next_offset": 150, "answer_offset": 149, "elapsed_s": 5.484}

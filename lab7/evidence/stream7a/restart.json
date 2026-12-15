@@ -1,0 +1,12 @@
+{
+  "stopped_pid": 31720,
+  "stopped_at": "2026-12-15T18:30:47.513Z",
+  "stopped_offset": 75,
+  "stop_exit_code": 1,
+  "restarted_pid": 27736,
+  "restarted_at": "2026-12-15T18:32:47.494Z",
+  "pause_s": 120.0,
+  "offset_before_restart": 75,
+  "first_offset_after_restart": 75,
+  "first_id_after_restart": 106949498
+}

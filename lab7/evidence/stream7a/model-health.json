@@ -1,0 +1,14 @@
+{
+  "pid": 12856,
+  "health": "ok",
+  "free_before_mib": 2889,
+  "free_after_mib": 2394,
+  "model_working_set_mib": 518.4,
+  "context": 4096,
+  "threads": 6,
+  "gpu_layers": 0,
+  "combined_free_mib": 567,
+  "combined_model_working_set_mib": 1752.2,
+  "combined_rustfs_working_set_mib": 111.8,
+  "combined_kafka_memory": "363.2MiB / 1GiB"
+}

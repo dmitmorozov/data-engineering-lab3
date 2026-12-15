@@ -1,0 +1,3 @@
+-r ../lab6/requirements.lock.txt
+confluent-kafka==2.12.2
+jsonschema==4.26.0

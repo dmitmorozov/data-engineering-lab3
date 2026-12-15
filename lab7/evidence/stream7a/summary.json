@@ -1,0 +1,15 @@
+{
+  "backend": "llm",
+  "strategy": "whole",
+  "sent": 150,
+  "iceberg_rows": 150,
+  "elapsed_s": 684.437,
+  "active_s": 564.437,
+  "vacancies_per_min_active": 15.945,
+  "vacancies_per_min_with_pause": 13.149,
+  "max_kafka_lag": 150,
+  "final_kafka_lag": 0,
+  "final_end_to_end_lag": 0,
+  "sample_interval_s": 5,
+  "sample_count": 135
+}

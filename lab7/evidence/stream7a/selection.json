@@ -1,0 +1,9 @@
+{
+  "silver_snapshot": 8378463880274989082,
+  "bronze_snapshot": 2452340025025299361,
+  "silver_rows": 2057,
+  "selected_rows": 150,
+  "distinct_descriptions": 1850,
+  "first_date": "2024-09-11",
+  "last_date": "2024-09-04"
+}

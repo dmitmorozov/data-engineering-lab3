@@ -1,0 +1,11 @@
+{
+  "location": "s3://hh-lake/lab7/stream7a/answers",
+  "snapshot_id": 3996131631562301861,
+  "expected": 150,
+  "rows": 150,
+  "distinct_ids": 150,
+  "pass": true,
+  "missing_ids": [],
+  "extra_ids": [],
+  "duplicate_ids": []
+}
