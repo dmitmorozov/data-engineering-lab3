@@ -9,6 +9,7 @@
 | № 5: Kubernetes, ресурсы и планирование | [lab5](lab5/) | [PDF](lab5/report/lab5_report.pdf) |
 | № 6: PySpark и Apache Iceberg | [lab6](lab6/) | [PDF](lab6/report/lab6_report.pdf) |
 | № 7: Kafka, локальная модель и Iceberg | [lab7](lab7/) | [PDF](lab7/report/lab7_report.pdf) |
+| № 8: Анализ ответов модели и повторов вакансий | [lab8](lab8/) | [Jupyter-ноутбук](lab8/lab8.ipynb) |
 
 Python 3.11+, Docker Desktop с Linux-контейнерами. Код № 4 использует функции
 MapReduce из № 3. Исходные данные и временные файлы в репозиторий не входят.
